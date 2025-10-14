@@ -1,0 +1,20 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Build or dist folders
+build/
+dist/
+
+# System or editor folders
+.DS_Store
+.idea/
+Thumbs.db
+config.bat
